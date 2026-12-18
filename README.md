@@ -5,7 +5,7 @@
 ## How to Install
 The Koans are compatible with either Squeak 5.1 or Squeak trunk (check Travis for more information). The easiest way to install the Koans is by getting [Metacello](https://github.com/dalehenrich/metacello-work) and then executing the following snippet:
 
-````
+````Smalltalk
 Metacello new
   baseline: 'Koans';
   repository: 'github://hpi-swa-teaching/Koans/src';
